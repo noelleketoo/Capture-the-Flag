@@ -1,0 +1,13 @@
+red:
+    - teleop
+
+world:
+    red:
+        agents: [[30, 0]]
+        flags: [[35, 0]]
+        capture_points: [[40, 0]]
+    blue:
+        agents: []
+        flags: [[-35, 0]]
+        capture_points: [[-40, 0]]
+    rate_hz: 60
